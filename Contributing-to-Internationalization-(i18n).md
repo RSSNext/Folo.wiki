@@ -3,7 +3,7 @@ We welcome contributions to our internationalization efforts! This guide will he
 ## Before Started
 
 > [!IMPORTANT]
-> If it's a new language, please check for [existing issues](https://github.com/RSSNext/Follow/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen+label%3Ai18n) before starting. If none exist, [submit a new issue](https://github.com/RSSNext/Follow/issues/new?assignees=&labels=i18n,triage&projects=&template=i18n.yml&title=%5Bi18n%5D:+) to avoid duplicating efforts.
+> If it's a new language, please check for [existing issues](https://github.com/RSSNext/Follow/labels/i18n) before starting. If none exist, [submit a new issue](https://github.com/RSSNext/Follow/issues/new?assignees=&labels=i18n,triage&projects=&template=i18n.yml&title=%5Bi18n%5D:+) to avoid duplicating efforts.
 >
 > If you need an invitation code for development, please mention any staff member in the #general channel on [Discord](https://discord.gg/xHCVQZ6wmZ) and provide your issue address. We will provide you with a code.
 
