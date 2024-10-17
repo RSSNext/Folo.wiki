@@ -1,1 +1,1 @@
-# Daily Power Reward
+## Daily Power Reward
