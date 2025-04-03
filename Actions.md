@@ -1,3 +1,17 @@
+## Common Use Cases
+
+### Exclude specific content from my timeline
+
+Here's an example: exclude twitter content that starts with "RT," indicating forwarded content, so it doesn't appear in my timeline.
+
+![](https://github.com/user-attachments/assets/71aa76ef-c4a5-48f4-817e-1375637ca2b0)
+
+### Notify me when new content is available
+
+Here's an example: send me a notification when there are updates in the `Notifications` view or the feed with the title containing `News`.
+
+![](https://github.com/user-attachments/assets/6492526e-54b2-4e33-88d2-102ce8a8c08c)
+
 ## Webhooks
 
 ### Request Parameters
