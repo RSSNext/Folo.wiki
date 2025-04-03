@@ -66,6 +66,6 @@ type WebhookPayload = {
 
 ![](https://github.com/user-attachments/assets/e16fbf40-d5fb-4fba-a25b-20a8819d9b77)
 
-3. Check forwarding on Telegram
+3. Check forwarding in Telegram
 
 ![](https://github.com/user-attachments/assets/0c8fcfaf-b8e4-4afa-87aa-88d17b71022c)
