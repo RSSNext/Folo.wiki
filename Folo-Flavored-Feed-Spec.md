@@ -1,5 +1,7 @@
 ## Feed definition in Folo
 
+The following are the data types of feeds and entries in Folo.
+
 ```ts
 type FeedModel = {
     url: string;
@@ -65,7 +67,11 @@ type EntryModel = {
 }
 ```
 
-## Convert from JSON Feed
+## Conversion logics
+
+Folo supports the parsing of JSON Feed, RSS, Email, Wehbook. The complete parsing logic is detailed below.
+
+### Convert from JSON Feed
 
 ```ts
 import { getPublishedAt, safeTTL } from "@/lib/helpers"
@@ -139,7 +145,7 @@ export const modelizeJsonFeed: FeedModelizerFunction = async (data: JsonFeedV1.F
 }
 ```
 
-## Convert from RSS
+### Convert from RSS
 
 ```ts
 import Parser from "rss-parser"
@@ -265,7 +271,7 @@ export const modelizeRssFeed: FeedModelizerFunction = async (data: string) => {
 }
 ```
 
-## Convert from Email
+### Convert from Email
 
 ```ts
 import { z } from "zod"
@@ -316,7 +322,7 @@ export const modelizeEmail = async (email: z.infer<typeof emailZodSchema>, categ
 }
 ```
 
-## Convert from Webhook
+### Convert from Webhook
 
 ```ts
 import type { z } from "zod"
