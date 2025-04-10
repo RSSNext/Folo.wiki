@@ -1,3 +1,16 @@
+## Supported Features
+
+- Control on and off of
+  - AI summary
+  - AI translation
+  - Readability
+  - Viewing source content
+- Receive notifications of new entries
+- Silence specific entries
+- Block specific entries
+- Rewrite the content of specific entries
+- Trigger webhooks to your api
+
 ## Common Use Cases
 
 ### Exclude specific content from my timeline
