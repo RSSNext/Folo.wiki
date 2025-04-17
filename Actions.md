@@ -1,15 +1,14 @@
 ## Supported Features
 
-- Control on and off of
-  - AI summary
-  - AI translation
-  - Readability
-  - Viewing source content
-- Receive notifications of new entries
-- Silence specific entries
-- Block specific entries
-- Rewrite the content of specific entries
-- Trigger webhooks to your api
+- Generate summary using Al: Display AI summary at the top of the entry.
+- Translate: Translate the title, description, and body into the translation language you set in general.
+- Enable readability: Automatically enable the readability feature to access the full content.
+- View source content: Automatically open the source site.
+- Notification of new entry: Send notifications to your desktop, mobile, or web devices when there are new entry.
+- Silence: Automatically marked new content as read to reduce distractions for you.
+- Block: Block new content from appearing on your timeline.
+- Rewrite rules: Replace specific strings in the title, description, and body.
+- Webhooks: Trigger your webhooks api.
 
 ## Common Use Cases
 
