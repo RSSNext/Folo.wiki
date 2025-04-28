@@ -78,7 +78,7 @@ type WebhookPayload = {
 
 ### Examples
 
-**Forward the relevant updates through n8n to Telegram**
+**Forward the feed updates through n8n to Telegram**
 
 1. Set up the workflow using Webhook and Telegram nodes in n8n
 
@@ -95,3 +95,9 @@ type WebhookPayload = {
 3. Check forwarding in Telegram
 
 ![](https://github.com/user-attachments/assets/0c8fcfaf-b8e4-4afa-87aa-88d17b71022c)
+
+**Forward the starred entries through n8n to Telegram**
+
+Folo Actions as shown in the figure below.
+
+![](https://github.com/user-attachments/assets/b64f23f9-7591-4939-bc8d-66fa9e5bff86)
